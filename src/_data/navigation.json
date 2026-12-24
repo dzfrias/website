@@ -5,6 +5,10 @@
       "url": "/blog/"
     },
     {
+      "text": "RSS",
+      "url": "/rss.xml"
+    },
+    {
       "text": "GitHub",
       "url": "https://github.com/dzfrias"
     }
