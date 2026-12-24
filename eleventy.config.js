@@ -7,7 +7,7 @@ import markdownItFootnote from "markdown-it-footnote";
 import eleventyGoogleFonts from "eleventy-google-fonts";
 import pluginTOC from "eleventy-plugin-toc";
 import { minify } from "terser";
-import { feedPlugin } from "@11ty/eleventy-plugin-rss";
+import { rssPlugin } from "@11ty/eleventy-plugin-rss";
 
 const md = markdownIt({ html: true });
 
@@ -170,25 +170,7 @@ export default function (eleventyConfig) {
     files: ["dist/css/*.css"],
   });
 
-  eleventyConfig.addPlugin(feedPlugin, {
-    type: "rss",
-    outputPath: "/rss.xml",
-    collection: {
-      name: "posts",
-      limit: 0,
-      sort: "auto",
-    },
-    metadata: {
-      language: "en-us",
-      title: "Diego Frias",
-      subtitle: "My personal blog",
-      base: "https://dzfrias.dev/",
-      author: {
-        name: "Diego Frias",
-        email: "mail@dzfrias.dev",
-      }
-    }
-  });
+  eleventyConfig.addPlugin(rssPlugin);
 
   return {
     markdownTemplateEngine: "njk",
