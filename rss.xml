@@ -9,7 +9,7 @@
     <item>
       <title>Premature Optimization is Bad, But...</title>
       <link>https://dzfrias.dev/blog/premature-optimization/</link>
-      <description></description>
+      <description>My opinion on the classic warnings against premature optimization.</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/premature-optimization/</guid>
@@ -17,7 +17,7 @@
     <item>
       <title>Forays into Servo #0</title>
       <link>https://dzfrias.dev/blog/servo-0/</link>
-      <description></description>
+      <description>My first report on my work on the Servo project!</description>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/servo-0/</guid>
@@ -25,7 +25,7 @@
     <item>
       <title>CPU-Abstracted SIMD Is Bad</title>
       <link>https://dzfrias.dev/blog/abstract-simd/</link>
-      <description></description>
+      <description>My opinions on SIMD interfaces that abstract over intrinsics, instructions, and specific CPU capabilities.</description>
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/abstract-simd/</guid>
@@ -33,7 +33,7 @@
     <item>
       <title>Writing an ASan Runtime in Zig #2</title>
       <link>https://dzfrias.dev/blog/asan-zig-2/</link>
-      <description></description>
+      <description>An exploration into how ASan&#39;s stack detection works.</description>
       <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/asan-zig-2/</guid>
@@ -41,7 +41,7 @@
     <item>
       <title>On Using LLMs For This Blog</title>
       <link>https://dzfrias.dev/blog/llms-for-writing/</link>
-      <description></description>
+      <description>Why I do not use LLMs for this blog.</description>
       <pubDate>Sat, 08 Aug 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/llms-for-writing/</guid>
@@ -49,7 +49,7 @@
     <item>
       <title>Writing an ASan Runtime in Zig #1</title>
       <link>https://dzfrias.dev/blog/asan-zig-1/</link>
-      <description></description>
+      <description>A deep dive into how ASan&#39;s memory quarantine works.</description>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/asan-zig-1/</guid>
@@ -57,7 +57,7 @@
     <item>
       <title>Writing an ASan Runtime in Zig #0</title>
       <link>https://dzfrias.dev/blog/asan-zig-0/</link>
-      <description></description>
+      <description>A look into an alternative runtime for Address Sanitizer that I am writing in Zig.</description>
       <pubDate>Mon, 20 Jul 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/asan-zig-0/</guid>
@@ -65,7 +65,7 @@
     <item>
       <title>Highlighting Rust Doctests in Neovim</title>
       <link>https://dzfrias.dev/blog/rust-neovim-doctest-highlighting/</link>
-      <description></description>
+      <description>A code snippet for injecting Rust syntax highlighting into doctests in Neovim, using tree-sitter.</description>
       <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/rust-neovim-doctest-highlighting/</guid>
@@ -73,7 +73,7 @@
     <item>
       <title>A Copy-Paste Flag Parser for Zig</title>
       <link>https://dzfrias.dev/blog/zig-flags/</link>
-      <description></description>
+      <description>A command line argument parser for Zig that focuses on a small code footprint.</description>
       <pubDate>Wed, 10 Jun 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/zig-flags/</guid>
@@ -81,7 +81,7 @@
     <item>
       <title>Issues with the EML Function</title>
       <link>https://dzfrias.dev/blog/eml/</link>
-      <description></description>
+      <description>Apparent major correctness issues I have found with the much-hyped EML paper preprint.</description>
       <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/eml/</guid>
@@ -89,7 +89,7 @@
     <item>
       <title>xxUTF: Unicode Normalization at Speed</title>
       <link>https://dzfrias.dev/blog/xxutf/</link>
-      <description></description>
+      <description>xxUTF provides highly optimized Unicode normalization and case folding routines for UTF-8 and UTF-16 using SIMD. All in a small, simple C library.</description>
       <pubDate>Sun, 31 May 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/xxutf/</guid>
@@ -97,7 +97,7 @@
     <item>
       <title>Neovim and Tree-Sitter Post-Archive</title>
       <link>https://dzfrias.dev/blog/tree-sitter-dl/</link>
-      <description></description>
+      <description>This post introduces a replacement for nvim-treesitter: a simple Python script for managing tree-sitter parsers.</description>
       <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/tree-sitter-dl/</guid>
@@ -105,7 +105,7 @@
     <item>
       <title>The Tools I Use - 2026</title>
       <link>https://dzfrias.dev/blog/tools-2026/</link>
-      <description></description>
+      <description>Here are the tools I use, both for writing code and daily life, 2026 edition.</description>
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/tools-2026/</guid>
@@ -113,7 +113,7 @@
     <item>
       <title>Fast Unicode Character Lookups</title>
       <link>https://dzfrias.dev/blog/unicode-trie/</link>
-      <description></description>
+      <description>An example of how tries can be used to achieve fast lookups for small integers on a static dataset without taking up much space.</description>
       <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/unicode-trie/</guid>
@@ -121,7 +121,7 @@
     <item>
       <title>Understanding Zig Build Options</title>
       <link>https://dzfrias.dev/blog/zig-build-options/</link>
-      <description></description>
+      <description>This post walks through setting up build options in Zig for use in compile-time code.</description>
       <pubDate>Tue, 18 Feb 2025 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/zig-build-options/</guid>
@@ -129,7 +129,7 @@
     <item>
       <title>A Clean Build of OpenSSL using Zig</title>
       <link>https://dzfrias.dev/blog/openssl-zig/</link>
-      <description></description>
+      <description>A Zig package that builds OpenSSL using the Zig build system, with no caveats or workarounds.</description>
       <pubDate>Sat, 18 Jan 2025 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/openssl-zig/</guid>
@@ -137,7 +137,7 @@
     <item>
       <title>Godot - First Impressions</title>
       <link>https://dzfrias.dev/blog/godot-first-impressions/</link>
-      <description></description>
+      <description>My first impressions with the Godot game engine, after using Unity for two years.</description>
       <pubDate>Tue, 07 Jan 2025 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/godot-first-impressions/</guid>
@@ -145,7 +145,7 @@
     <item>
       <title>Arc Projectiles: Computing Angles</title>
       <link>https://dzfrias.dev/blog/projectiles/</link>
-      <description></description>
+      <description>A jouney through computing projectile launch angles, featuring both math and code.</description>
       <pubDate>Mon, 23 Dec 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/projectiles/</guid>
@@ -153,7 +153,7 @@
     <item>
       <title>SMTP 101: Sending Emails</title>
       <link>https://dzfrias.dev/blog/email-client-pt2/</link>
-      <description></description>
+      <description>An exploration of the SMTP email protocol, with examples featuring iCloud Mail.</description>
       <pubDate>Fri, 29 Nov 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/email-client-pt2/</guid>
@@ -161,7 +161,7 @@
     <item>
       <title>The Tools I Use - 2024</title>
       <link>https://dzfrias.dev/blog/tools-2024/</link>
-      <description></description>
+      <description>Here are the tools I use, both for writing code and daily life, 2024 edition.</description>
       <pubDate>Fri, 15 Nov 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/tools-2024/</guid>
@@ -169,7 +169,7 @@
     <item>
       <title>So how does email actually work?</title>
       <link>https://dzfrias.dev/blog/email-client-pt1/</link>
-      <description></description>
+      <description>A mini dive into the workings of the IMAP email protocol and the procedures of an email client.</description>
       <pubDate>Mon, 04 Nov 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/email-client-pt1/</guid>
@@ -177,7 +177,7 @@
     <item>
       <title>A Temporary Pause on Posts</title>
       <link>https://dzfrias.dev/blog/temporary-pause/</link>
-      <description></description>
+      <description>A little update on the next few weeks.</description>
       <pubDate>Wed, 04 Sep 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/temporary-pause/</guid>
@@ -185,7 +185,7 @@
     <item>
       <title>Experiments with the Swift Language</title>
       <link>https://dzfrias.dev/blog/swift-experience/</link>
-      <description></description>
+      <description>A report of the things I like and dislike about the Swift language, specifically in comparison to C++ and Rust.</description>
       <pubDate>Sat, 31 Aug 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/swift-experience/</guid>
@@ -193,7 +193,7 @@
     <item>
       <title>Ladybird WebAssembly Update #3</title>
       <link>https://dzfrias.dev/blog/ladybird-wasm-3/</link>
-      <description></description>
+      <description>My fourth update on the Ladybird WebAssembly implementation.</description>
       <pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/ladybird-wasm-3/</guid>
@@ -201,7 +201,7 @@
     <item>
       <title>A Modern Writing Setup For Neovim</title>
       <link>https://dzfrias.dev/blog/neovim-writing-setup/</link>
-      <description></description>
+      <description>A Neovim setup for grammar and spell checking, using modern LSP tools like nvim-lspconfig.</description>
       <pubDate>Mon, 22 Jul 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/neovim-writing-setup/</guid>
@@ -209,7 +209,7 @@
     <item>
       <title>Finding Bugs in log(n) Time With Git Bisect</title>
       <link>https://dzfrias.dev/blog/git-bisect/</link>
-      <description></description>
+      <description>A post about git bisect, possibly the most satisfying tool to find bugs.</description>
       <pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/git-bisect/</guid>
@@ -217,7 +217,7 @@
     <item>
       <title>Ladybird WebAssembly Update #2</title>
       <link>https://dzfrias.dev/blog/ladybird-wasm-2/</link>
-      <description></description>
+      <description>My third update on the Ladybird WebAssembly implementation.</description>
       <pubDate>Wed, 10 Jul 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/ladybird-wasm-2/</guid>
@@ -225,7 +225,7 @@
     <item>
       <title>Exploring SIMD-Backed Strings</title>
       <link>https://dzfrias.dev/blog/simd-backed-strings/</link>
-      <description></description>
+      <description>A report on my creation of SIMD-backed strings, an extremely fast small string type with SIMD built-in.</description>
       <pubDate>Tue, 25 Jun 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/simd-backed-strings/</guid>
@@ -233,7 +233,7 @@
     <item>
       <title>The Minimal Rust-Wasm Setup for 2024</title>
       <link>https://dzfrias.dev/blog/rust-wasm-minimal-setup/</link>
-      <description></description>
+      <description>This post will go over the quickest way to get your Rust code running on the web in 2024!</description>
       <pubDate>Mon, 17 Jun 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/rust-wasm-minimal-setup/</guid>
@@ -241,7 +241,7 @@
     <item>
       <title>Ladybird WebAssembly Update #1</title>
       <link>https://dzfrias.dev/blog/ladybird-wasm-1/</link>
-      <description></description>
+      <description>My second update on the Ladybird WebAssembly implementation.</description>
       <pubDate>Thu, 13 Jun 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/ladybird-wasm-1/</guid>
@@ -249,7 +249,7 @@
     <item>
       <title>Side project: Fast definite integral calculator</title>
       <link>https://dzfrias.dev/blog/romberg/</link>
-      <description></description>
+      <description>An overview of a small project: a fast definite integral calculator.</description>
       <pubDate>Sun, 09 Jun 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/romberg/</guid>
@@ -257,7 +257,7 @@
     <item>
       <title>Ladybird WebAssembly Update #0</title>
       <link>https://dzfrias.dev/blog/ladybird-wasm-0/</link>
-      <description></description>
+      <description>The first of (ideally) many updates about the Ladybird WebAssembly implementation.</description>
       <pubDate>Sun, 02 Jun 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/ladybird-wasm-0/</guid>
@@ -265,7 +265,7 @@
     <item>
       <title>Hello Footnotes</title>
       <link>https://dzfrias.dev/blog/hello-footnotes/</link>
-      <description></description>
+      <description>An exciting update in the blog: footnotes!</description>
       <pubDate>Sun, 26 May 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/hello-footnotes/</guid>
@@ -273,7 +273,7 @@
     <item>
       <title>Game Project: Get The Memo</title>
       <link>https://dzfrias.dev/blog/get-the-memo/</link>
-      <description></description>
+      <description>A reflection on a video game project that I&#39;ve been working on for a few months!</description>
       <pubDate>Wed, 15 May 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/get-the-memo/</guid>
@@ -281,7 +281,7 @@
     <item>
       <title>Downcasting invalidates abstraction</title>
       <link>https://dzfrias.dev/blog/downcasting-invalidates-abstraction/</link>
-      <description></description>
+      <description>My thoughts on the idea of downcasting.</description>
       <pubDate>Wed, 10 Apr 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/downcasting-invalidates-abstraction/</guid>
@@ -289,7 +289,7 @@
     <item>
       <title>Redesigning the website</title>
       <link>https://dzfrias.dev/blog/redesign/</link>
-      <description></description>
+      <description>The blog went through another redesign! This post goes over some of the changes I&#39;ve made.</description>
       <pubDate>Tue, 02 Apr 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/redesign/</guid>
@@ -297,7 +297,7 @@
     <item>
       <title>Privacy with ungoogled-chromium</title>
       <link>https://dzfrias.dev/blog/ungoogled-chromium/</link>
-      <description></description>
+      <description>This post introduces ungoogled-chromium, my web browser of choice.</description>
       <pubDate>Fri, 22 Mar 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/ungoogled-chromium/</guid>
@@ -305,7 +305,7 @@
     <item>
       <title>Fun Fixture Tests in Rust</title>
       <link>https://dzfrias.dev/blog/fun-fixtures/</link>
-      <description></description>
+      <description>Learn about writing fixture tests and a fixture harness in Rust!</description>
       <pubDate>Fri, 15 Mar 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/fun-fixtures/</guid>
@@ -313,7 +313,7 @@
     <item>
       <title>Fix your posture with almostontop</title>
       <link>https://dzfrias.dev/blog/almostontop/</link>
-      <description></description>
+      <description>An introduction to my favorite shell plugin, almostontop. Save your neck the pain in those long coding sessions!</description>
       <pubDate>Sun, 10 Mar 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/almostontop/</guid>
@@ -321,7 +321,7 @@
     <item>
       <title>Rebuilding the Website</title>
       <link>https://dzfrias.dev/blog/new-look/</link>
-      <description></description>
+      <description>In this post, I&#39;ll go over some high-level changes I&#39;ve made to this website.</description>
       <pubDate>Wed, 06 Mar 2024 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/new-look/</guid>
@@ -329,7 +329,7 @@
     <item>
       <title>arena.nvim: A frecency-based buffer switcher</title>
       <link>https://dzfrias.dev/blog/arena-nvim/</link>
-      <description></description>
+      <description>arena.nvim aims to be the ultimate buffer-management solution, allowing you to hop around files as fast as you can think!</description>
       <pubDate>Sun, 01 Oct 2023 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/arena-nvim/</guid>
@@ -337,7 +337,7 @@
     <item>
       <title>Build a Lexer with Automatic Semicolon Insertion in Rust</title>
       <link>https://dzfrias.dev/blog/automatic-semicolon-lexer/</link>
-      <description></description>
+      <description>A walkthrough on how to build your own lexer with automatic semicolon insertion!</description>
       <pubDate>Sat, 22 Jul 2023 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/automatic-semicolon-lexer/</guid>
@@ -345,7 +345,7 @@
     <item>
       <title>How to Deploy Rust Binaries with GitHub Actions</title>
       <link>https://dzfrias.dev/blog/deploy-rust-cross-platform-github-actions/</link>
-      <description></description>
+      <description>A tutorial for deploying Rust binaries to a GitHub release, cross-platform!</description>
       <pubDate>Fri, 23 Jun 2023 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/deploy-rust-cross-platform-github-actions/</guid>
@@ -353,7 +353,7 @@
     <item>
       <title>Projectable: A Command-Line Project Manager</title>
       <link>https://dzfrias.dev/blog/projectable/</link>
-      <description></description>
+      <description>Projectable is a highly configurable command-line project manager: everything your project needs from a comfortable and smooth interface.</description>
       <pubDate>Thu, 22 Jun 2023 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/projectable/</guid>
@@ -361,7 +361,7 @@
     <item>
       <title>The Definitive Neovim Unity Setup of 2023</title>
       <link>https://dzfrias.dev/blog/neovim-unity-setup/</link>
-      <description></description>
+      <description>A neovim setup for Unity that actually works in 2023, with minimal dependencies.</description>
       <pubDate>Tue, 20 Jun 2023 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/neovim-unity-setup/</guid>
@@ -369,7 +369,7 @@
     <item>
       <title>The Beginning of this Blog</title>
       <link>https://dzfrias.dev/blog/the-beginning-of-this-blog/</link>
-      <description></description>
+      <description>Welcome to the blog! This post contains a bit about blog and what to expect.</description>
       <pubDate>Fri, 16 Jun 2023 00:00:00 +0000</pubDate>
       <dc:creator>Diego Frias</dc:creator>
       <guid>https://dzfrias.dev/blog/the-beginning-of-this-blog/</guid>
